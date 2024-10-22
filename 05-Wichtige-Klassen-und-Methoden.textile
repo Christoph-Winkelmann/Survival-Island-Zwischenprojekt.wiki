@@ -3,3 +3,5 @@
 "Location-Klasse":https://github.com/Christoph-Winkelmann/Survival-Island-Zwischenprojekt/wiki/Location%E2%80%90Klasse-und-Unterklassen
 
 "Game-Klasse":https://github.com/Christoph-Winkelmann/Survival-Island-Zwischenprojekt/wiki/Game%E2%80%90Klasse
+
+"Player-Klasse":https://github.com/Christoph-Winkelmann/Survival-Island-Zwischenprojekt/wiki/Player%E2%80%90Klasse
