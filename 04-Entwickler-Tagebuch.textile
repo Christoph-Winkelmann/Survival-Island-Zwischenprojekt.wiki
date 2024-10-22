@@ -7,7 +7,8 @@
 		- Der hier vorliegende Ansatz ist sehr modular und kann für jedes Menü oder jeden Entscheidungs-Dialog im gesamten Programm genutzt werden.
 		- Ich habe auch Ansätze gefunden, die das "Flackern" beim Re-Rendering der Anzeige entfernen oder die den Text zentrieren oder mit Farbe 
                   arbeiten.
-		- Ich habe mich dennoch für diese minimalistische Lösung entschieden, weil die anderen Lösungen viel mehr Code und Einarbeitung erfordern, was wiederum über den Zweck dieses Projektes hinaus geht. 
+		- Ich habe mich dennoch für diese minimalistische Lösung entschieden, weil die anderen Lösungen viel mehr Code und Einarbeitung erfordern, 
+                  was wiederum über den Zweck dieses Projektes hinaus geht. 
 	+ Klasse "Game" erstellt. Wird später möglicherweise noch erweitert oder umbenannt. Momentan ruft sie nur das Hauptmenü auf.
 		- Diese Klasse ist der zentrale Ort, an dem der Spielverlauf abgebildet ist.
 		- Diesen Ort brauche ich aus Gründen der Übersichtlichkeit.
