@@ -8,6 +8,7 @@ Im Constructor muss der Header, ein Artwork, eine Prompt(Überschrift/Kontext) u
 ***
 
 ### Die Methode DisplayMenuOptions() erkläre ich zuerst, ist aber Teil des Loops der Methode GetMenuChoice().
+Sie ist für die visuelle Rückmeldung an den User verantwortlich.
 
 <img width="1265" alt="DisplayMenuOptions" src="https://github.com/user-attachments/assets/74dfd375-c6f7-4efc-a45f-45c3acfbb518">
 
@@ -19,7 +20,10 @@ Option2
 ***
 
 ### GetMenuChoice()
+Diese Methode ist dafür verantwortlich, den "_selectedIndex" basierend auf der Tastatureingabe des Users anzupassen.
 
 <img width="1421" alt="GetMenuChoices" src="https://github.com/user-attachments/assets/a2b21bb9-27e6-40a7-929f-de7593c68337">
 
-Durch Drücken der "Pfeiltaste oben", "Pfeiltaste unten" und "Enter"
+Wie man sieht, wird das Menü in jedem Schleifendurchlauf komplett neu gerendert. Dies erzeugt eine Art "Flackern" der Konsole. Mir ist bewusst, dass man das mit dem gezielten Löschen einzelner Zeilen der Konsole umgehen kann. Zunächst war mir die Funktionalität jedoch wichtiger, als diese visuelle Feinheit. Möglicherweise wird dies aber später noch optimiert.
+Zurück zur Funktionsweise der Mothode:
+In einer Fallentscheidung erkennt die Methode, welche Taste der User gedrückt hat. "Pfeiltaste nach oben" dekrementiert den "_selectedIndex", "Pfeiltaste nach unten" inkrementiert "_selectedIndex" und die "Enter" Taste beendet die Methode und legt somit den finalen Wert von "_selectedIndex" fest.
