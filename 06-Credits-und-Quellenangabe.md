@@ -1,3 +1,7 @@
+<img width="1144" alt="title" src="https://github.com/user-attachments/assets/1f67e187-280b-43e6-83df-c52d0a131593">
+
+Großes Dankeschön an alle Hilfen und Resourcen :)
+
 ### Text-Art
 
 [Text to ASCII Art Generator](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
