@@ -1,4 +1,6 @@
-### Eines der Herzstücke dieses Programm ist die Klasse "Menu".
+### Die Klasse "Menu"
+
+Eines der Herzstücke dieses Programmes.
 
 <img width="713" alt="class and constructor" src="https://github.com/user-attachments/assets/7a6ee3ec-eff5-4912-b6a8-10b1eee2b40e">
 
@@ -7,7 +9,9 @@ Im Constructor muss der Header, ein Artwork, eine Prompt(Überschrift/Kontext) u
 
 ***
 
-### Die Methode DisplayMenuOptions() erkläre ich zuerst, ist aber Teil des Loops der Methode GetMenuChoice().
+### DisplayMenuOptions() 
+
+Diese Methode erkläre ich zuerst. Sie ist aber Teil des Loops der Methode GetMenuChoice().
 Sie ist für die visuelle Rückmeldung an den User verantwortlich.
 
 <img width="1265" alt="DisplayMenuOptions" src="https://github.com/user-attachments/assets/74dfd375-c6f7-4efc-a45f-45c3acfbb518">
