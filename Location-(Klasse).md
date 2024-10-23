@@ -10,7 +10,7 @@ Name und Artwork werden hinterlegt und die Modifikatoren, welche die jeweilige L
 ***
 
 
-### Universelle Methode Run()
+### Methode Run()
 
 <img width="1413" alt="UniversalLocationRunMethod" src="https://github.com/user-attachments/assets/9af9463e-68f0-4136-95e0-85d29c6cf237">
 
