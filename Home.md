@@ -8,4 +8,4 @@ Auf den folgenden Seiten werde ich dieses Projekt und meinen Code so gut ich kan
 
 ### Downloads
 
-[Zu den Downloads](https://github.com/Christoph-Winkelmann/Survival-Island-Zwischenprojekt/releases)
+[Zur aktuellsten Version](https://github.com/Christoph-Winkelmann/Survival-Island-Zwischenprojekt/releases/tag/patch)
