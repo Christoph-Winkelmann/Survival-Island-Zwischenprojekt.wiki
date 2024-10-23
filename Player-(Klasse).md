@@ -1,4 +1,4 @@
-Methode GatherResources()
+### Methode GatherResources()
 <img width="1447" alt="GatherResourcesMethod" src="https://github.com/user-attachments/assets/5982ac18-e29c-4421-881e-66868b6bfbcd">
 
 Methode Travel()
