@@ -1,4 +1,6 @@
-### Im Folgenden sind Links zu einigen der wichtigsten Klassen und Methoden, sowie eine Beschreibung ihrer Funktionsweise:
+### Wichtige Klassen:
+
+Im Folgenden eine Übersicht der hier vorgestellten Klassen und Methoden. Diese Sammlung beinhaltet natürlich nicht alle Elemente, die wichtig für mein Programm sind. Diese Liste wird über die Zeit nach ergänzt werden.
 
 [Menu (Klasse)](https://github.com/Christoph-Winkelmann/Survival-Island-Zwischenprojekt/wiki/Menu-(Klasse))
 
