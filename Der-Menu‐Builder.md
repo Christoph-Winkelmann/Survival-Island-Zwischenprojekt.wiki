@@ -7,7 +7,7 @@ Im Constructor muss der Header, ein Artwork, eine Prompt(Überschrift/Kontext) u
 
 ***
 
-# Die Methode DisplayMenuOptions() erkläre ich zuerst, ist aber Teil des Loops der Methode GetMenuChoice().
+### Die Methode DisplayMenuOptions() erkläre ich zuerst, ist aber Teil des Loops der Methode GetMenuChoice().
 
 <img width="1265" alt="DisplayMenuOptions" src="https://github.com/user-attachments/assets/74dfd375-c6f7-4efc-a45f-45c3acfbb518">
 
@@ -18,7 +18,7 @@ Option2
 
 ***
 
-# GetMenuChoice()
+### GetMenuChoice()
 
 <img width="1421" alt="GetMenuChoices" src="https://github.com/user-attachments/assets/a2b21bb9-27e6-40a7-929f-de7593c68337">
 
