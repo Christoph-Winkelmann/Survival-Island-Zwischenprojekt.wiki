@@ -1,4 +1,6 @@
-<img width="1144" alt="title" src="https://github.com/user-attachments/assets/1f67e187-280b-43e6-83df-c52d0a131593">
+
+<img width="509" alt="endtitle" src="https://github.com/user-attachments/assets/1ad148ec-6306-4450-9e4f-4e389ecc60e6">
+
 
 Großes Dankeschön an alle Hilfen und Resourcen :)
 
