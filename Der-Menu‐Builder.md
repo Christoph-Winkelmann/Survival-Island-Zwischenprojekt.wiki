@@ -15,6 +15,7 @@ Sie ist für die visuelle Rückmeldung an den User verantwortlich.
 Hier werden zunächst Header, Artwork und Prompt angezeigt. Danach wird durch die Liste "_menuOptions" iteriert und jedes Element wird untereinander angezeigt. Sollte bei den Iterationen der Listen-Index mit dem Wert von"_selectedIndex" übereinstimmen, wird das entsprechende Listenelement mit dem Prefix "<<" und dem Suffix ">>" eingerahmt. Dies ist natürlich beim ersten Aufruf des entsprechenden Menüs immer das erste Listenelement.
 Beispiel: 
 << Option1 >>
+
 Option2
 
 ***
@@ -25,5 +26,7 @@ Diese Methode ist dafür verantwortlich, den "_selectedIndex" basierend auf der 
 <img width="1421" alt="GetMenuChoices" src="https://github.com/user-attachments/assets/a2b21bb9-27e6-40a7-929f-de7593c68337">
 
 Wie man sieht, wird das Menü in jedem Schleifendurchlauf komplett neu gerendert. Dies erzeugt eine Art "Flackern" der Konsole. Mir ist bewusst, dass man das mit dem gezielten Löschen einzelner Zeilen der Konsole umgehen kann. Zunächst war mir die Funktionalität jedoch wichtiger, als diese visuelle Feinheit. Möglicherweise wird dies aber später noch optimiert.
+
 Zurück zur Funktionsweise der Mothode:
+
 In einer Fallentscheidung erkennt die Methode, welche Taste der User gedrückt hat. "Pfeiltaste nach oben" dekrementiert den "_selectedIndex", "Pfeiltaste nach unten" inkrementiert "_selectedIndex" und die "Enter" Taste beendet die Methode und legt somit den finalen Wert von "_selectedIndex" fest.
