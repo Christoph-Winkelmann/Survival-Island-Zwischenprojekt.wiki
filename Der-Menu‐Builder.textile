@@ -4,6 +4,8 @@ Im Constructor muss der Header, ein Artwork, eine Prompt(Überschrift/Kontext) u
 
 <img width="713" alt="class and constructor" src="https://github.com/user-attachments/assets/7a6ee3ec-eff5-4912-b6a8-10b1eee2b40e">
 
+***
+
 Die Methode DisplayMenuOptions() erkläre ich zuerst, ist aber Teil des Loops der Methode GetMenuChoice().
 
 Hier werden zunächst Header, Artwork und Prompt angezeigt. Danach wird durch die Liste "_menuOptions" iteriert und jedes Element wird untereinander angezeigt. Sollte bei den Iterationen der Listen-Index mit dem Wert von"_selectedIndex" übereinstimmen, wird das entsprechende Listenelement mit dem Prefix "<<" und dem Suffix ">>" eingerahmt. Dies ist natürlich beim ersten Aufruf des entsprechenden Menüs immer das erste Listenelement.
