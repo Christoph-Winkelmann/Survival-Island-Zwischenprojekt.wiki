@@ -1,4 +1,4 @@
-### Wichtige Klassen:
+### Wichtige Klassen
 
 Im Folgenden eine Übersicht der hier vorgestellten Klassen und Methoden. Diese Sammlung beinhaltet natürlich nicht alle Elemente, die wichtig für mein Programm sind. Diese Liste wird über die Zeit nach ergänzt werden.
 
