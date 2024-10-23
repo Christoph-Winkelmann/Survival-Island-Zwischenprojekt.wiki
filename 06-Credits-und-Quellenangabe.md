@@ -1,14 +1,16 @@
-Für alle ASCII Überschriften: [Text to ASCII Art Generator](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+### Text-Art
+
+[Text to ASCII Art Generator](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
 
 
-YouTube Tutorials:
+### YouTube Tutorials:
 
 [Menu Concept - Michael Hadley](https://www.youtube.com/watch?v=qAWhGEPMlS8)
 
 [Scene Structure - Michael Hadley](https://www.youtube.com/watch?v=eBadZxYe6I4&list=PL-LDQE9x9hLwldZPPGwqXixr-_DfINfxk&index=33)
 
 
-Art Assets:
+### Art Assets:
 
 [Beach Scene - by jgs](https://www.asciiart.eu/nature/beach)
 
